@@ -1,0 +1,53 @@
+.container {
+    /* background-color: aqua; */
+    display: flex;
+    padding: 1.5rem;
+}
+
+.logo {
+    display: flex;
+    /* background-color: aliceblue; */
+    align-items: center;
+    flex: 1;
+    gap: 1.5rem;
+}
+
+.logo>img {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.logo>span {
+    font-weight: 500;
+    font-size: 1.5rem;
+    color: rgb(23, 20, 38);
+}
+.right{
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.menu{
+    /* background-color: bisque; */
+    display: flex;
+    gap:2rem;
+    list-style: none;
+    font-weight: 500;
+    cursor: pointer;
+}
+.search{
+    height: 50%;
+    width: 7rem;
+    border: none;
+    border-radius: 7px;
+}
+.cart{
+    height: 1.5rem;
+    width: 1.5rem;
+}
+.menu>li:hover{
+    color: orange;
+}
